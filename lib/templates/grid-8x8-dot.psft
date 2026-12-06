@@ -2,16 +2,17 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Grid - 8x8 - Dot",
-  "savedAt": "2026-12-04T18:55:28.914Z",
+  "savedAt": "2026-12-06T21:42:21.503Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 19,
-    "savedAt": "2026-12-04T18:55:28.914Z",
+    "version": 21,
+    "savedAt": "2026-12-06T21:42:21.498Z",
     "page": {
       "id": "page",
       "type": "page",
       "paperSize": "a4",
       "orientation": "portrait",
+      "borderless": false,
       "margin": {
         "top": 10,
         "right": 5,
@@ -25,7 +26,6 @@
     "layers": [
       {
         "id": "5841a305-26fb-4901-ad05-191af91f83c1",
-        "type": "grid",
         "name": "Grid Dot",
         "visible": true,
         "margin": {
@@ -35,7 +35,7 @@
           "left": 0
         },
         "horizontalAlign": "center",
-        "verticalAlign": "top",
+        "verticalAlign": "middle",
         "offsetX": 0,
         "offsetY": 0,
         "strokes": [
@@ -59,6 +59,7 @@
         "reference": "margin",
         "canContainLayers": true,
         "drawContentAboveChildren": false,
+        "type": "grid",
         "rows": 34,
         "columns": 25,
         "rowSpacingMm": 8,
@@ -186,7 +187,6 @@
       },
       {
         "id": "878494c2-f2d0-4545-a366-c2c824b225e2",
-        "type": "rectangle",
         "name": "Page Border",
         "visible": true,
         "margin": {
@@ -225,6 +225,7 @@
         "reference": "content",
         "canContainLayers": true,
         "drawContentAboveChildren": false,
+        "type": "rectangle",
         "widthMm": 100,
         "heightMm": 50,
         "spanWidth": true,

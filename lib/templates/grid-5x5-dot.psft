@@ -2,16 +2,17 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Grid - 5x5 - Dot",
-  "savedAt": "2026-12-04T18:59:41.949Z",
+  "savedAt": "2026-12-06T21:43:21.613Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 19,
-    "savedAt": "2026-12-04T18:59:41.949Z",
+    "version": 21,
+    "savedAt": "2026-12-06T21:43:21.613Z",
     "page": {
       "id": "page",
       "type": "page",
       "paperSize": "a4",
       "orientation": "portrait",
+      "borderless": false,
       "margin": {
         "top": 10,
         "right": 5,
@@ -34,7 +35,7 @@
           "left": 0
         },
         "horizontalAlign": "center",
-        "verticalAlign": "top",
+        "verticalAlign": "middle",
         "offsetX": 0,
         "offsetY": 0,
         "strokes": [

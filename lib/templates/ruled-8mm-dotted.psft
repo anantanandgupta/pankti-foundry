@@ -1,16 +1,18 @@
 {
   "format": "pankti-stationary-foundry-template",
   "version": 1,
-  "name": "Doted Rules - Index Column - Date Field",
-  "savedAt": "2026-12-01T12:03:34.139Z",
+  "name": "Ruled - 8mm - Dotted",
+  "savedAt": "2026-12-06T21:45:17.101Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 19,
-    "savedAt": "2026-12-01T12:03:34.139Z",
+    "version": 21,
+    "savedAt": "2026-12-06T21:45:17.101Z",
     "page": {
       "id": "page",
       "type": "page",
+      "paperSize": "a4",
       "orientation": "portrait",
+      "borderless": false,
       "margin": {
         "top": 10,
         "right": 5,
@@ -18,9 +20,8 @@
         "left": 5
       },
       "bleedMm": 0.5,
-      "canContainLayers": true,
       "nudgeMm": 0.25,
-      "paperSize": "a4"
+      "canContainLayers": true
     },
     "layers": [
       {
@@ -72,9 +73,10 @@
         "parentId": "page",
         "reference": "margin",
         "canContainLayers": true,
+        "drawContentAboveChildren": false,
         "type": "rows",
-        "rows": 26,
-        "rowHeightMm": 10,
+        "rows": 33,
+        "rowHeightMm": 8,
         "showTop": false,
         "showBottom": true,
         "showCheckboxes": false,
@@ -92,7 +94,7 @@
           "top": 0,
           "right": 0,
           "bottom": 0,
-          "left": 19.5
+          "left": 20
         },
         "horizontalAlign": "left",
         "verticalAlign": "top",
@@ -110,13 +112,13 @@
           },
           {
             "thickness": 0.25,
+            "gap": 0.5,
             "color": "#8f8f8f",
             "pattern": {
               "id": "solid",
               "name": "Solid",
               "elements": []
-            },
-            "gap": 0.5
+            }
           }
         ],
         "strokeDefaults": {
@@ -133,6 +135,7 @@
         "parentId": "fa14bf5d-2bad-4e22-95d0-b8ec72cac52b",
         "reference": "content",
         "canContainLayers": false,
+        "drawContentAboveChildren": false,
         "type": "line",
         "orientation": "vertical",
         "span": true,
@@ -177,10 +180,58 @@
         "parentId": "fa14bf5d-2bad-4e22-95d0-b8ec72cac52b",
         "reference": "content",
         "canContainLayers": false,
+        "drawContentAboveChildren": false,
         "type": "line",
         "orientation": "horizontal",
         "span": true,
         "lengthMm": 100
+      },
+      {
+        "id": "dcbe8983-e910-4bc0-893e-9bf7bdc729e3",
+        "name": "Pankti",
+        "visible": true,
+        "margin": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "horizontalAlign": "left",
+        "verticalAlign": "bottom",
+        "offsetX": 14,
+        "offsetY": -1.75,
+        "strokes": [
+          {
+            "thickness": 0.5,
+            "color": "#8f8f8f"
+          }
+        ],
+        "strokeDefaults": {
+          "thickness": 0.5,
+          "gap": 1,
+          "color": "#8f8f8f",
+          "pattern": {
+            "id": "solid",
+            "name": "Solid",
+            "elements": []
+          }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "fa14bf5d-2bad-4e22-95d0-b8ec72cac52b",
+        "reference": "content",
+        "canContainLayers": false,
+        "drawContentAboveChildren": false,
+        "type": "text",
+        "text": "Pankti (8mm)",
+        "fontFamily": "Verdana",
+        "fontSizeMm": 3.25,
+        "fontWeight": 400,
+        "color": "#afafaf",
+        "baseline": "alphabetic",
+        "fillColor": "#ffffff",
+        "wrapText": true,
+        "textAlign": "left",
+        "rotation": "left"
       },
       {
         "id": "76d584f2-d64d-4d41-a8fb-0f0d60dfac1b",
@@ -221,6 +272,7 @@
         "parentId": "page",
         "reference": "margin",
         "canContainLayers": true,
+        "drawContentAboveChildren": false,
         "type": "rectangle",
         "widthMm": 54,
         "heightMm": 10,
@@ -235,8 +287,10 @@
           "bottomLeft": 0
         },
         "fillColor": null,
-        "showBorder": true,
-        "fillInside": false
+        "showBorder": false,
+        "fillInside": false,
+        "borderBehindChildren": true,
+        "fillBehindChildren": true
       },
       {
         "id": "e6ba5861-938c-4476-a7bc-f818d6890eb6",
@@ -272,6 +326,7 @@
         "parentId": "76d584f2-d64d-4d41-a8fb-0f0d60dfac1b",
         "reference": "content",
         "canContainLayers": false,
+        "drawContentAboveChildren": false,
         "type": "text",
         "text": "Date: ___/___/________",
         "fontFamily": "Verdana",
@@ -281,54 +336,8 @@
         "baseline": "alphabetic",
         "fillColor": null,
         "wrapText": false,
-        "textAlign": "left"
-      },
-      {
-        "id": "dcbe8983-e910-4bc0-893e-9bf7bdc729e3",
-        "name": "Pankti",
-        "visible": true,
-        "margin": {
-          "top": 0,
-          "right": 0,
-          "bottom": 0,
-          "left": 0
-        },
-        "horizontalAlign": "left",
-        "verticalAlign": "bottom",
-        "offsetX": 14,
-        "offsetY": -1.75,
-        "strokes": [
-          {
-            "thickness": 0.5,
-            "color": "#8f8f8f"
-          }
-        ],
-        "strokeDefaults": {
-          "thickness": 0.5,
-          "gap": 1,
-          "color": "#8f8f8f",
-          "pattern": {
-            "id": "solid",
-            "name": "Solid",
-            "elements": []
-          }
-        },
-        "strokeAlignment": "middle",
-        "parentId": "fa14bf5d-2bad-4e22-95d0-b8ec72cac52b",
-        "reference": "content",
-        "canContainLayers": false,
-        "drawContentAboveChildren": false,
-        "type": "text",
-        "text": "Pankti (10mm)",
-        "fontFamily": "Verdana",
-        "fontSizeMm": 3.25,
-        "fontWeight": 400,
-        "color": "#afafaf",
-        "baseline": "alphabetic",
-        "fillColor": "#ffffff",
-        "wrapText": true,
         "textAlign": "left",
-        "rotation": "left"
+        "rotation": "normal"
       }
     ],
     "patterns": [
@@ -382,11 +391,49 @@
             "gapMm": 0.5
           }
         ]
+      },
+      {
+        "id": "192559f3-d727-4e80-91df-80243f60b1f6",
+        "name": "test",
+        "elements": [
+          {
+            "kind": "dash",
+            "lengthMm": 2,
+            "gapMm": 1
+          },
+          {
+            "kind": "dot",
+            "gapMm": 1
+          }
+        ]
+      },
+      {
+        "id": "b5f14764-bafc-4995-88c0-1e7329b62274",
+        "name": "Portable Dash",
+        "elements": [
+          {
+            "kind": "dash",
+            "lengthMm": 3,
+            "gapMm": 2
+          }
+        ]
+      },
+      {
+        "id": "9b8afb16-a6ce-4675-baef-454168c7aecb",
+        "name": "Portable Dash Copy",
+        "elements": [
+          {
+            "kind": "dash",
+            "lengthMm": 3.5,
+            "gapMm": 0.5
+          }
+        ]
       }
     ],
     "colors": [
       "#afafaf",
-      "#8f8f8f"
+      "#8f8f8f",
+      "#ffffff"
     ]
   }
 }

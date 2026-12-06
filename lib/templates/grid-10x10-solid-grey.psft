@@ -2,15 +2,17 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Grid - 10x10 - Solid Grey",
-  "savedAt": "2026-12-02T18:37:46.914Z",
+  "savedAt": "2026-12-06T21:41:59.468Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 19,
-    "savedAt": "2026-12-02T18:37:46.914Z",
+    "version": 21,
+    "savedAt": "2026-12-06T21:41:59.465Z",
     "page": {
       "id": "page",
       "type": "page",
+      "paperSize": "a4",
       "orientation": "portrait",
+      "borderless": false,
       "margin": {
         "top": 10,
         "right": 5,
@@ -19,8 +21,7 @@
       },
       "bleedMm": 0.5,
       "nudgeMm": 0.25,
-      "canContainLayers": true,
-      "paperSize": "a4"
+      "canContainLayers": true
     },
     "layers": [
       {
@@ -34,7 +35,7 @@
           "left": 0
         },
         "horizontalAlign": "center",
-        "verticalAlign": "top",
+        "verticalAlign": "middle",
         "offsetX": 0,
         "offsetY": 0,
         "strokes": [
@@ -62,6 +63,7 @@
         "parentId": "page",
         "reference": "margin",
         "canContainLayers": true,
+        "drawContentAboveChildren": false,
         "type": "rows",
         "rows": 27,
         "rowHeightMm": 10,
@@ -113,6 +115,7 @@
         "parentId": "8bee938e-840f-42b4-8a24-90bc263082da",
         "reference": "content",
         "canContainLayers": true,
+        "drawContentAboveChildren": false,
         "type": "columns",
         "columns": 20,
         "columnWidthMm": 10,
@@ -164,6 +167,7 @@
         "parentId": "8bee938e-840f-42b4-8a24-90bc263082da",
         "reference": "content",
         "canContainLayers": true,
+        "drawContentAboveChildren": false,
         "type": "rectangle",
         "widthMm": 70,
         "heightMm": 12,
@@ -179,7 +183,9 @@
         },
         "fillColor": "#ffffff",
         "showBorder": true,
-        "fillInside": false
+        "fillInside": false,
+        "borderBehindChildren": true,
+        "fillBehindChildren": true
       },
       {
         "id": "ee6f2862-e19d-4a30-b357-d5375730ab07",
@@ -230,6 +236,7 @@
         "parentId": "ea8a8bea-403b-46c1-93e4-40393c70a78d",
         "reference": "content",
         "canContainLayers": false,
+        "drawContentAboveChildren": false,
         "type": "line",
         "orientation": "horizontal",
         "span": true,

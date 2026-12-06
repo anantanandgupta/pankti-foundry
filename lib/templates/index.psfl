@@ -1,0 +1,108 @@
+{
+  "format": "pankti-stationery-foundry-library",
+  "version": 1,
+  "categories": [
+    {
+      "slug": "ruled",
+      "name": "Ruled"
+    },
+    {
+      "slug": "graphs",
+      "name": "Graphs"
+    },
+    {
+      "slug": "grids",
+      "name": "Grids"
+    },
+    {
+      "slug": "others",
+      "name": "Others"
+    }
+  ],
+  "templates": [
+    {
+      "fileName": "graph-10x10-grid-lines.psft",
+      "category": "graphs"
+    },
+    {
+      "fileName": "graph-8x8-grid-lines.psft",
+      "category": "graphs"
+    },
+    {
+      "fileName": "graph-5x5-grid-lines.psft",
+      "category": "graphs"
+    },
+    {
+      "fileName": "grid-10x10-dot.psft",
+      "category": "grids"
+    },
+    {
+      "fileName": "grid-10x10-solid-grey.psft",
+      "category": "grids"
+    },
+    {
+      "fileName": "grid-8x8-dot.psft",
+      "category": "grids"
+    },
+    {
+      "fileName": "grid-8x8-solid-grey.psft",
+      "category": "grids"
+    },
+    {
+      "fileName": "grid-5x5-dot.psft",
+      "category": "grids"
+    },
+    {
+      "fileName": "grid-5x5-solid-grey.psft",
+      "category": "grids"
+    },
+    {
+      "fileName": "task-list.psft",
+      "category": "others"
+    },
+    {
+      "fileName": "ruled-6mm-solid.psft",
+      "category": "ruled"
+    },
+    {
+      "fileName": "ruled-8mm-solid.psft",
+      "category": "ruled"
+    },
+    {
+      "fileName": "ruled-10mm-solid.psft",
+      "category": "ruled"
+    },
+    {
+      "fileName": "ruled-10mm-dotted.psft",
+      "category": "ruled"
+    },
+    {
+      "fileName": "ruled-8mm-dotted.psft",
+      "category": "ruled"
+    },
+    {
+      "fileName": "ruled-6mm-dotted.psft",
+      "category": "ruled"
+    },
+    {
+      "fileName": "ruled-10mm-dashs.psft",
+      "category": "ruled"
+    },
+    {
+      "fileName": "ruled-8mm-dashs.psft",
+      "category": "ruled"
+    },
+    {
+      "fileName": "ruled-6mm-dashs.psft",
+      "category": "ruled"
+    },
+    {
+      "fileName": "index-page-8mm.psft",
+      "category": "others"
+    },
+    {
+      "fileName": "index-page-10mm.psft",
+      "category": "others"
+    }
+  ]
+}
