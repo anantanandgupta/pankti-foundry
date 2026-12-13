@@ -1,0 +1,369 @@
+{
+  "format": "pankti-stationary-foundry-template",
+  "version": 1,
+  "name": "Ruled - 7mm - Dotted",
+  "savedAt": "2026-12-13T22:10:49.042Z",
+  "document": {
+    "format": "pankti-stationary-foundry",
+    "version": 22,
+    "savedAt": "2026-12-13T22:10:49.041Z",
+    "page": {
+      "id": "page",
+      "kind": "page",
+      "name": "Page",
+      "parentId": null,
+      "visible": true,
+      "paddingUniform": false,
+      "paddingMm": 10,
+      "padding": {
+        "top": 10,
+        "right": 5,
+        "bottom": 10,
+        "left": 5
+      },
+      "children": [
+        {
+          "id": "fa14bf5d-2bad-4e22-95d0-b8ec72cac52b",
+          "kind": "shape",
+          "shape": "rules",
+          "name": "Horizontal Solid Rules",
+          "parentId": "page",
+          "visible": true,
+          "reference": "content",
+          "paddingUniform": true,
+          "paddingMm": 0,
+          "padding": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "horizontalAlign": "center",
+          "verticalAlign": "bottom",
+          "offsetX": 0,
+          "offsetY": 0,
+          "rotationDeg": 0,
+          "rotationAnchorX": "center",
+          "rotationAnchorY": "middle",
+          "orientation": "horizontal",
+          "count": 38,
+          "gapMm": 7,
+          "lengthMm": 200,
+          "spanLength": false,
+          "showStart": false,
+          "showEnd": true,
+          "showCheckboxes": false,
+          "checkboxSide": "start",
+          "checkboxOffsetMm": 5,
+          "checkboxColor": "#8f8f8f",
+          "checkboxBorderMm": 0.5,
+          "checkboxShape": "square",
+          "fill": null,
+          "showStroke": true,
+          "strokes": [
+            {
+              "thickness": 0.25,
+              "color": "#afafaf",
+              "pattern": {
+                "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
+                "name": "Dotted Copy",
+                "elements": [
+                  {
+                    "kind": "dot",
+                    "gapMm": 0.5
+                  }
+                ]
+              }
+            }
+          ],
+          "strokeAlignment": "middle",
+          "children": [
+            {
+              "id": "027dbd0c-a15e-4d39-b029-adffd2cbc32c",
+              "kind": "shape",
+              "shape": "line",
+              "name": "Index Column Divider",
+              "parentId": "fa14bf5d-2bad-4e22-95d0-b8ec72cac52b",
+              "visible": true,
+              "reference": "content",
+              "paddingUniform": true,
+              "paddingMm": 0,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              },
+              "horizontalAlign": "left",
+              "verticalAlign": "top",
+              "offsetX": 20,
+              "offsetY": 0,
+              "rotationDeg": 0,
+              "rotationAnchorX": "center",
+              "rotationAnchorY": "middle",
+              "orientation": "vertical",
+              "lengthMm": 264,
+              "spanLength": true,
+              "fill": null,
+              "showStroke": true,
+              "strokes": [
+                {
+                  "thickness": 0.25,
+                  "color": "#8f8f8f",
+                  "pattern": {
+                    "id": "solid",
+                    "name": "Solid",
+                    "elements": []
+                  }
+                },
+                {
+                  "thickness": 0.25,
+                  "gap": 0.5,
+                  "color": "#8f8f8f",
+                  "pattern": {
+                    "id": "solid",
+                    "name": "Solid",
+                    "elements": []
+                  }
+                }
+              ],
+              "strokeAlignment": "middle",
+              "children": [],
+              "contentBehindChildren": false,
+              "parentClip": "bleed"
+            },
+            {
+              "id": "5884e6cd-4897-4b52-b2da-b65cc3ccaf36",
+              "kind": "shape",
+              "shape": "line",
+              "name": "Top Thick Rule",
+              "parentId": "fa14bf5d-2bad-4e22-95d0-b8ec72cac52b",
+              "visible": true,
+              "reference": "content",
+              "paddingUniform": true,
+              "paddingMm": 0,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              },
+              "horizontalAlign": "center",
+              "verticalAlign": "top",
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotationDeg": 0,
+              "rotationAnchorX": "center",
+              "rotationAnchorY": "middle",
+              "orientation": "horizontal",
+              "lengthMm": 200,
+              "spanLength": true,
+              "fill": null,
+              "showStroke": true,
+              "strokes": [
+                {
+                  "thickness": 0.5,
+                  "color": "#8f8f8f",
+                  "pattern": {
+                    "id": "solid",
+                    "name": "Solid",
+                    "elements": []
+                  }
+                }
+              ],
+              "strokeAlignment": "middle",
+              "children": [],
+              "contentBehindChildren": false,
+              "parentClip": "bleed"
+            }
+          ],
+          "contentBehindChildren": true,
+          "parentClip": "bleed"
+        },
+        {
+          "id": "76d584f2-d64d-4d41-a8fb-0f0d60dfac1b",
+          "kind": "shape",
+          "shape": "rectangle",
+          "name": "Date Box",
+          "parentId": "page",
+          "visible": true,
+          "reference": "content",
+          "paddingUniform": true,
+          "paddingMm": 0,
+          "padding": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "horizontalAlign": "right",
+          "verticalAlign": "top",
+          "offsetX": -5,
+          "offsetY": 0,
+          "rotationDeg": 0,
+          "rotationAnchorX": "center",
+          "rotationAnchorY": "middle",
+          "widthMm": 54,
+          "heightMm": 10,
+          "spanWidth": false,
+          "spanHeight": false,
+          "roundedTogether": true,
+          "cornerRadiusMm": 1,
+          "corners": {
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomRight": 0,
+            "bottomLeft": 0
+          },
+          "fill": null,
+          "showStroke": false,
+          "strokes": [
+            {
+              "thickness": 0.5,
+              "color": "#8f8f8f",
+              "pattern": {
+                "id": "solid",
+                "name": "Solid",
+                "elements": []
+              }
+            }
+          ],
+          "strokeAlignment": "start",
+          "children": [
+            {
+              "id": "e6ba5861-938c-4476-a7bc-f818d6890eb6",
+              "kind": "shape",
+              "shape": "text",
+              "name": "Date Field",
+              "parentId": "76d584f2-d64d-4d41-a8fb-0f0d60dfac1b",
+              "visible": true,
+              "reference": "content",
+              "paddingUniform": true,
+              "paddingMm": 0,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              },
+              "horizontalAlign": "center",
+              "verticalAlign": "bottom",
+              "offsetX": -1,
+              "offsetY": -1.35,
+              "rotationDeg": 0,
+              "rotationAnchorX": "center",
+              "rotationAnchorY": "middle",
+              "text": "Date: ___/___/________",
+              "fontFamily": "Verdana",
+              "fontWeight": 400,
+              "fontSizeMm": 3.5,
+              "color": "#8f8f8f",
+              "textAlign": "left",
+              "baseline": "alphabetic",
+              "wrap": false,
+              "fill": null,
+              "showStroke": false,
+              "strokes": [
+                {
+                  "thickness": 0.5,
+                  "color": "#8f8f8f"
+                }
+              ],
+              "strokeAlignment": "middle",
+              "children": [],
+              "contentBehindChildren": false,
+              "parentClip": "bleed"
+            }
+          ],
+          "contentBehindChildren": true,
+          "parentClip": "bleed"
+        },
+        {
+          "id": "5298a841-d255-45fc-afd5-72ebab1c6588",
+          "kind": "shape",
+          "shape": "text",
+          "name": "Pankti",
+          "parentId": "page",
+          "visible": true,
+          "reference": "content",
+          "paddingUniform": true,
+          "paddingMm": 0,
+          "padding": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "horizontalAlign": "left",
+          "verticalAlign": "bottom",
+          "offsetX": 0,
+          "offsetY": 0,
+          "rotationDeg": 90,
+          "rotationAnchorX": "center",
+          "rotationAnchorY": "middle",
+          "text": "Pankti (7mm)",
+          "fontFamily": "Verdana",
+          "fontWeight": 400,
+          "fontSizeMm": 2.5,
+          "color": "#afafaf",
+          "textAlign": "left",
+          "baseline": "alphabetic",
+          "wrap": true,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "showStroke": false,
+          "strokes": [
+            {
+              "thickness": 0.5,
+              "color": "#8f8f8f"
+            }
+          ],
+          "strokeAlignment": "middle",
+          "children": [],
+          "contentBehindChildren": false,
+          "parentClip": "bleed"
+        }
+      ],
+      "contentBehindChildren": true,
+      "paperSize": "a4",
+      "orientation": "portrait",
+      "borderless": false,
+      "bleedMm": 0.5,
+      "nudgeMm": 0.25
+    },
+    "strokeDefaults": {
+      "thickness": 0.25,
+      "gap": 1,
+      "color": "#afafaf",
+      "pattern": {
+        "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
+        "name": "Dotted Copy",
+        "elements": [
+          {
+            "kind": "dot",
+            "gapMm": 0.5
+          }
+        ]
+      }
+    },
+    "patterns": [
+      {
+        "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
+        "name": "Dotted Copy",
+        "elements": [
+          {
+            "kind": "dot",
+            "gapMm": 0.5
+          }
+        ]
+      }
+    ],
+    "colors": [
+      "#afafaf",
+      "#8f8f8f",
+      "#ffffff"
+    ]
+  }
+}

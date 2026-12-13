@@ -57,7 +57,7 @@
       "category": "grids"
     },
     {
-      "fileName": "ruled-6mm-solid.psft",
+      "fileName": "ruled-7mm-solid.psft",
       "category": "ruled"
     },
     {
@@ -69,7 +69,7 @@
       "category": "ruled"
     },
     {
-      "fileName": "ruled-10mm-dotted.psft",
+      "fileName": "ruled-7mm-dotted.psft",
       "category": "ruled"
     },
     {
@@ -77,11 +77,11 @@
       "category": "ruled"
     },
     {
-      "fileName": "ruled-6mm-dotted.psft",
+      "fileName": "ruled-10mm-dotted.psft",
       "category": "ruled"
     },
     {
-      "fileName": "ruled-10mm-dashs.psft",
+      "fileName": "ruled-7mm-dashs.psft",
       "category": "ruled"
     },
     {
@@ -89,7 +89,7 @@
       "category": "ruled"
     },
     {
-      "fileName": "ruled-6mm-dashs.psft",
+      "fileName": "ruled-10mm-dashs.psft",
       "category": "ruled"
     },
     {
@@ -107,6 +107,18 @@
     {
       "fileName": "task-list-page-8mm.psft",
       "category": "others"
+    },
+    {
+      "fileName": "grid-10x10-dotted-grey.psft",
+      "category": "grids"
+    },
+    {
+      "fileName": "grid-8x8-dotted-grey.psft",
+      "category": "grids"
+    },
+    {
+      "fileName": "grid-5x5-dotted-grey.psft",
+      "category": "grids"
     }
   ]
 }
