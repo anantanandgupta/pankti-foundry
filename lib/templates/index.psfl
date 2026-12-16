@@ -93,14 +93,6 @@
       "category": "ruled"
     },
     {
-      "fileName": "index-page-8mm.psft",
-      "category": "others"
-    },
-    {
-      "fileName": "index-page-10mm.psft",
-      "category": "others"
-    },
-    {
       "fileName": "task-list-page-10mm.psft",
       "category": "others"
     },
@@ -119,6 +111,26 @@
     {
       "fileName": "grid-5x5-dotted-grey.psft",
       "category": "grids"
+    },
+    {
+      "fileName": "index-page-8mm-dotted.psft",
+      "category": "others"
+    },
+    {
+      "fileName": "index-page-10mm-dotted.psft",
+      "category": "others"
+    },
+    {
+      "fileName": "index-page-10mm-solid.psft",
+      "category": "others"
+    },
+    {
+      "fileName": "index-page-8mm-solid.psft",
+      "category": "others"
+    },
+    {
+      "fileName": "mini-graph.psft",
+      "category": "others"
     }
   ]
 }

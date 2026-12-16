@@ -1,12 +1,12 @@
 {
   "format": "pankti-stationary-foundry-template",
   "version": 1,
-  "name": "Index Page - 10mm",
-  "savedAt": "2026-12-13T23:44:33.496Z",
+  "name": "Index Page - 10mm - Solid",
+  "savedAt": "2026-12-15T19:32:41.681Z",
   "document": {
     "format": "pankti-stationary-foundry",
     "version": 22,
-    "savedAt": "2026-12-13T23:44:33.496Z",
+    "savedAt": "2026-12-15T19:32:41.681Z",
     "page": {
       "id": "page",
       "kind": "page",
@@ -115,14 +115,9 @@
                   "thickness": 0.25,
                   "color": "#afafaf",
                   "pattern": {
-                    "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
-                    "name": "Dotted Copy",
-                    "elements": [
-                      {
-                        "kind": "dot",
-                        "gapMm": 0.5
-                      }
-                    ]
+                    "id": "solid",
+                    "name": "Solid",
+                    "elements": []
                   }
                 }
               ],
@@ -324,50 +319,6 @@
                   "parentClip": "content"
                 },
                 {
-                  "id": "0b2bf113-54b5-4d20-85a0-49d827ac5521",
-                  "kind": "shape",
-                  "shape": "text",
-                  "name": "Descrtiption Header",
-                  "parentId": "d0171bd6-bd2a-4368-946a-a97f87eb0839",
-                  "visible": true,
-                  "reference": "content",
-                  "paddingUniform": true,
-                  "paddingMm": 0,
-                  "padding": {
-                    "top": 0,
-                    "right": 0,
-                    "bottom": 0,
-                    "left": 0
-                  },
-                  "horizontalAlign": "left",
-                  "verticalAlign": "top",
-                  "offsetX": 25,
-                  "offsetY": 3.35,
-                  "rotationDeg": 0,
-                  "rotationAnchorX": "center",
-                  "rotationAnchorY": "middle",
-                  "text": "Description",
-                  "fontFamily": "Verdana",
-                  "fontWeight": 400,
-                  "fontSizeMm": 3.5,
-                  "color": "#8f8f8f",
-                  "textAlign": "left",
-                  "baseline": "alphabetic",
-                  "wrap": true,
-                  "fill": null,
-                  "showStroke": false,
-                  "strokes": [
-                    {
-                      "thickness": 0.5,
-                      "color": "#8f8f8f"
-                    }
-                  ],
-                  "strokeAlignment": "middle",
-                  "children": [],
-                  "contentBehindChildren": false,
-                  "parentClip": "bleed"
-                },
-                {
                   "id": "9a9cbec9-b3c4-44c5-b91f-a8c23b598c89",
                   "kind": "shape",
                   "shape": "text",
@@ -386,7 +337,7 @@
                   "horizontalAlign": "right",
                   "verticalAlign": "top",
                   "offsetX": -8.25,
-                  "offsetY": 3.35,
+                  "offsetY": 2.35,
                   "rotationDeg": 0,
                   "rotationAnchorX": "center",
                   "rotationAnchorY": "middle",
@@ -396,7 +347,51 @@
                   "fontSizeMm": 3.5,
                   "color": "#8f8f8f",
                   "textAlign": "left",
-                  "baseline": "alphabetic",
+                  "baseline": "middle",
+                  "wrap": true,
+                  "fill": null,
+                  "showStroke": false,
+                  "strokes": [
+                    {
+                      "thickness": 0.5,
+                      "color": "#8f8f8f"
+                    }
+                  ],
+                  "strokeAlignment": "middle",
+                  "children": [],
+                  "contentBehindChildren": false,
+                  "parentClip": "bleed"
+                },
+                {
+                  "id": "0b2bf113-54b5-4d20-85a0-49d827ac5521",
+                  "kind": "shape",
+                  "shape": "text",
+                  "name": "Descrtiption Header",
+                  "parentId": "d0171bd6-bd2a-4368-946a-a97f87eb0839",
+                  "visible": true,
+                  "reference": "content",
+                  "paddingUniform": true,
+                  "paddingMm": 0,
+                  "padding": {
+                    "top": 0,
+                    "right": 0,
+                    "bottom": 0,
+                    "left": 0
+                  },
+                  "horizontalAlign": "left",
+                  "verticalAlign": "top",
+                  "offsetX": 25,
+                  "offsetY": 2.35,
+                  "rotationDeg": 0,
+                  "rotationAnchorX": "center",
+                  "rotationAnchorY": "middle",
+                  "text": "Description",
+                  "fontFamily": "Verdana",
+                  "fontWeight": 400,
+                  "fontSizeMm": 3.5,
+                  "color": "#8f8f8f",
+                  "textAlign": "left",
+                  "baseline": "middle",
                   "wrap": true,
                   "fill": null,
                   "showStroke": false,
@@ -416,7 +411,7 @@
               "parentClip": "content"
             },
             {
-              "id": "c08b6cb1-15ef-4460-90b7-98dd9cab01b0",
+              "id": "fe9a3fe0-af5a-459e-b081-17e728e195a7",
               "kind": "shape",
               "shape": "text",
               "name": "Pankti",
@@ -485,7 +480,7 @@
           "horizontalAlign": "center",
           "verticalAlign": "top",
           "offsetX": 0,
-          "offsetY": 3.8,
+          "offsetY": 3.75,
           "rotationDeg": 0,
           "rotationAnchorX": "center",
           "rotationAnchorY": "middle",
@@ -495,7 +490,7 @@
           "fontSizeMm": 8,
           "color": "#8f8f8f",
           "textAlign": "center",
-          "baseline": "alphabetic",
+          "baseline": "cap-middle",
           "wrap": false,
           "fill": null,
           "showStroke": false,
@@ -528,18 +523,7 @@
         "elements": []
       }
     },
-    "patterns": [
-      {
-        "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
-        "name": "Dotted Copy",
-        "elements": [
-          {
-            "kind": "dot",
-            "gapMm": 0.5
-          }
-        ]
-      }
-    ],
+    "patterns": [],
     "colors": [
       "#8f8f8f",
       "#afafaf",

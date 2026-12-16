@@ -2,7 +2,7 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Grid - 10x10 - Solid Grey",
-  "savedAt": "2026-12-13T23:31:44.496Z",
+  "savedAt": "2026-12-15T19:18:12.202Z",
   "document": {
     "format": "pankti-stationary-foundry",
     "version": 22,
@@ -310,8 +310,8 @@
                           "thickness": 0.25,
                           "color": "#8f8f8f",
                           "pattern": {
-                            "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
-                            "name": "Dotted Copy",
+                            "id": "dotted-compact",
+                            "name": "Dotted (Compact)",
                             "elements": [
                               {
                                 "kind": "dot",
@@ -356,18 +356,7 @@
         "elements": []
       }
     },
-    "patterns": [
-      {
-        "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
-        "name": "Dotted Copy",
-        "elements": [
-          {
-            "kind": "dot",
-            "gapMm": 0.5
-          }
-        ]
-      }
-    ],
+    "patterns": [],
     "colors": [
       "#afafaf",
       "#8f8f8f",
