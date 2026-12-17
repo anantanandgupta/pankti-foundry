@@ -334,22 +334,6 @@
       "bleedMm": 0.5,
       "nudgeMm": 0.25
     },
-    "strokeDefaults": {
-      "thickness": 0.25,
-      "gap": 1,
-      "color": "#afafaf",
-      "pattern": {
-        "id": "dashed",
-        "name": "Dashed",
-        "elements": [
-          {
-            "kind": "dash",
-            "lengthMm": 2,
-            "gapMm": 1
-          }
-        ]
-      }
-    },
     "patterns": [],
     "colors": [
       "#afafaf",

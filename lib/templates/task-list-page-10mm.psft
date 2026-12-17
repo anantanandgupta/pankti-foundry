@@ -2,11 +2,11 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Task List Page - 10mm",
-  "savedAt": "2026-12-15T19:18:12.207Z",
+  "savedAt": "2026-12-17T08:08:59.350Z",
   "document": {
     "format": "pankti-stationary-foundry",
     "version": 22,
-    "savedAt": "2026-12-13T23:48:24.227Z",
+    "savedAt": "2026-12-17T08:08:59.350Z",
     "page": {
       "id": "page",
       "kind": "page",
@@ -112,7 +112,7 @@
               "showStroke": true,
               "strokes": [
                 {
-                  "thickness": 0.25,
+                  "thickness": 0.3,
                   "color": "#afafaf",
                   "pattern": {
                     "id": "dotted-compact",
@@ -347,12 +347,12 @@
                   "rotationAnchorX": "center",
                   "rotationAnchorY": "middle",
                   "text": "Task",
-                  "fontFamily": "Trebuchet MS",
-                  "fontWeight": 600,
+                  "fontFamily": "Verdana",
+                  "fontWeight": 400,
                   "fontSizeMm": 3.5,
                   "color": "#8f8f8f",
                   "textAlign": "left",
-                  "baseline": "alphabetic",
+                  "baseline": "cap-middle",
                   "wrap": true,
                   "fill": null,
                   "showStroke": false,
@@ -391,12 +391,12 @@
                   "rotationAnchorX": "center",
                   "rotationAnchorY": "middle",
                   "text": "Date",
-                  "fontFamily": "Trebuchet MS",
-                  "fontWeight": 600,
+                  "fontFamily": "Verdana",
+                  "fontWeight": 400,
                   "fontSizeMm": 3.5,
                   "color": "#8f8f8f",
                   "textAlign": "left",
-                  "baseline": "alphabetic",
+                  "baseline": "cap-middle",
                   "wrap": true,
                   "fill": null,
                   "showStroke": false,
@@ -495,7 +495,7 @@
           "fontSizeMm": 8,
           "color": "#8f8f8f",
           "textAlign": "center",
-          "baseline": "alphabetic",
+          "baseline": "cap-middle",
           "wrap": false,
           "fill": null,
           "showStroke": false,
@@ -517,16 +517,6 @@
       "borderless": false,
       "bleedMm": 0.5,
       "nudgeMm": 0.25
-    },
-    "strokeDefaults": {
-      "thickness": 0.5,
-      "gap": 1,
-      "color": "#8f8f8f",
-      "pattern": {
-        "id": "solid",
-        "name": "Solid",
-        "elements": []
-      }
     },
     "patterns": [],
     "colors": [

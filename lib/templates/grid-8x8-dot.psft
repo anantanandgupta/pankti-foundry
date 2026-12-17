@@ -2,11 +2,11 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Grid - 8x8 - Dot",
-  "savedAt": "2026-12-15T19:18:12.204Z",
+  "savedAt": "2026-12-17T08:12:32.535Z",
   "document": {
     "format": "pankti-stationary-foundry",
     "version": 22,
-    "savedAt": "2026-12-13T22:28:10.143Z",
+    "savedAt": "2026-12-17T08:12:32.535Z",
     "page": {
       "id": "page",
       "kind": "page",
@@ -16,17 +16,17 @@
       "paddingUniform": false,
       "paddingMm": 10,
       "padding": {
-        "top": 10,
+        "top": 5,
         "right": 5,
-        "bottom": 10,
+        "bottom": 5,
         "left": 5
       },
       "children": [
         {
-          "id": "878494c2-f2d0-4545-a366-c2c824b225e2",
+          "id": "b258f09e-1aee-43d2-9b3e-a8f8613da098",
           "kind": "shape",
-          "shape": "rectangle",
-          "name": "Page Border",
+          "shape": "grid",
+          "name": "Grid Dot",
           "parentId": "page",
           "visible": true,
           "reference": "content",
@@ -45,85 +45,32 @@
           "rotationDeg": 0,
           "rotationAnchorX": "center",
           "rotationAnchorY": "middle",
-          "widthMm": 200,
-          "heightMm": 277,
-          "spanWidth": false,
-          "spanHeight": false,
-          "roundedTogether": true,
-          "cornerRadiusMm": 2,
-          "corners": {
-            "topLeft": 0,
-            "topRight": 0,
-            "bottomRight": 0,
-            "bottomLeft": 0
-          },
+          "rows": 35,
+          "columns": 25,
+          "rowSpacingMm": 8,
+          "columnSpacingMm": 8,
+          "dotSizeMm": 0.4,
+          "dotColor": "#8f8f8f",
+          "showFirstRow": false,
+          "showLastRow": false,
+          "showFirstColumn": false,
+          "showLastColumn": false,
           "fill": null,
-          "showStroke": true,
+          "showStroke": false,
           "strokes": [
             {
               "thickness": 0.5,
-              "color": "#8f8f8f",
-              "pattern": {
-                "id": "solid",
-                "name": "Solid",
-                "elements": []
-              }
+              "color": "#8f8f8f"
             }
           ],
           "strokeAlignment": "middle",
           "children": [
             {
-              "id": "5841a305-26fb-4901-ad05-191af91f83c1",
-              "kind": "shape",
-              "shape": "grid",
-              "name": "Grid Dot",
-              "parentId": "878494c2-f2d0-4545-a366-c2c824b225e2",
-              "visible": true,
-              "reference": "content",
-              "paddingUniform": true,
-              "paddingMm": 0,
-              "padding": {
-                "top": 0,
-                "right": 0,
-                "bottom": 0,
-                "left": 0
-              },
-              "horizontalAlign": "center",
-              "verticalAlign": "middle",
-              "offsetX": 0,
-              "offsetY": 0,
-              "rotationDeg": 0,
-              "rotationAnchorX": "center",
-              "rotationAnchorY": "middle",
-              "rows": 34,
-              "columns": 24,
-              "rowSpacingMm": 8,
-              "columnSpacingMm": 8,
-              "dotSizeMm": 0.35,
-              "dotColor": "#afafaf",
-              "showFirstRow": true,
-              "showLastRow": true,
-              "showFirstColumn": true,
-              "showLastColumn": true,
-              "fill": null,
-              "showStroke": false,
-              "strokes": [
-                {
-                  "thickness": 0.5,
-                  "color": "#8f8f8f"
-                }
-              ],
-              "strokeAlignment": "middle",
-              "children": [],
-              "contentBehindChildren": true,
-              "parentClip": "bleed"
-            },
-            {
-              "id": "ea8a8bea-403b-46c1-93e4-40393c70a78d",
+              "id": "a37c19ed-862e-4a48-ba3e-61fbc6adc54a",
               "kind": "shape",
               "shape": "rectangle",
               "name": "Info Box",
-              "parentId": "878494c2-f2d0-4545-a366-c2c824b225e2",
+              "parentId": "b258f09e-1aee-43d2-9b3e-a8f8613da098",
               "visible": true,
               "reference": "content",
               "paddingUniform": true,
@@ -172,11 +119,11 @@
               "strokeAlignment": "middle",
               "children": [
                 {
-                  "id": "ee6f2862-e19d-4a30-b357-d5375730ab07",
+                  "id": "14ec4093-4bdf-43ac-b230-526d95d01d38",
                   "kind": "shape",
                   "shape": "line",
                   "name": "Info Line",
-                  "parentId": "ea8a8bea-403b-46c1-93e4-40393c70a78d",
+                  "parentId": "a37c19ed-862e-4a48-ba3e-61fbc6adc54a",
                   "visible": true,
                   "reference": "content",
                   "paddingUniform": true,
@@ -201,7 +148,7 @@
                   "showStroke": true,
                   "strokes": [
                     {
-                      "thickness": 0.25,
+                      "thickness": 0.3,
                       "color": "#8f8f8f",
                       "pattern": {
                         "id": "dotted-compact",
@@ -225,11 +172,11 @@
               "parentClip": "bleed"
             },
             {
-              "id": "cd61182a-d39a-492e-8cf2-4370662ef7c6",
+              "id": "d39da23b-b7dc-42ce-863c-27dcf4931e16",
               "kind": "shape",
               "shape": "text",
               "name": "Pankti",
-              "parentId": "878494c2-f2d0-4545-a366-c2c824b225e2",
+              "parentId": "b258f09e-1aee-43d2-9b3e-a8f8613da098",
               "visible": true,
               "reference": "content",
               "paddingUniform": true,
@@ -270,10 +217,71 @@
               "children": [],
               "contentBehindChildren": false,
               "parentClip": "bleed"
+            },
+            {
+              "id": "20615337-557a-4731-8d31-de82c422dd84",
+              "kind": "shape",
+              "shape": "rectangle",
+              "name": "Page Border",
+              "parentId": "b258f09e-1aee-43d2-9b3e-a8f8613da098",
+              "visible": true,
+              "reference": "content",
+              "paddingUniform": true,
+              "paddingMm": 0,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              },
+              "horizontalAlign": "center",
+              "verticalAlign": "middle",
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotationDeg": 0,
+              "rotationAnchorX": "center",
+              "rotationAnchorY": "middle",
+              "widthMm": 195,
+              "heightMm": 270,
+              "spanWidth": true,
+              "spanHeight": true,
+              "roundedTogether": true,
+              "cornerRadiusMm": 2,
+              "corners": {
+                "topLeft": 0,
+                "topRight": 0,
+                "bottomRight": 0,
+                "bottomLeft": 0
+              },
+              "fill": null,
+              "showStroke": true,
+              "strokes": [
+                {
+                  "thickness": 0.5,
+                  "color": "#8f8f8f",
+                  "pattern": {
+                    "id": "solid",
+                    "name": "Solid",
+                    "elements": []
+                  }
+                }
+              ],
+              "strokeAlignment": "middle",
+              "children": [],
+              "contentBehindChildren": false,
+              "parentClip": "bleed"
             }
           ],
-          "contentBehindChildren": false,
-          "parentClip": "bleed"
+          "contentBehindChildren": true,
+          "parentClip": "bleed",
+          "connectorType": "none",
+          "connectorThicknessMm": 0.25,
+          "connectorCount": 1,
+          "connectorDashLengthMm": 1,
+          "horizontalConnectorColor": "#8f8f8f",
+          "verticalConnectorColor": "#8f8f8f",
+          "showHorizontalConnectors": true,
+          "showVerticalConnectors": true
         }
       ],
       "contentBehindChildren": true,
@@ -283,20 +291,9 @@
       "bleedMm": 0.5,
       "nudgeMm": 0.25
     },
-    "strokeDefaults": {
-      "thickness": 0.5,
-      "gap": 1,
-      "color": "#8f8f8f",
-      "pattern": {
-        "id": "solid",
-        "name": "Solid",
-        "elements": []
-      }
-    },
     "patterns": [],
     "colors": [
       "#8f8f8f",
-      "#afafaf",
       "#ffffff"
     ]
   }

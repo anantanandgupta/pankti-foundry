@@ -2,11 +2,11 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Graph - 5x5 - Grid Lines",
-  "savedAt": "2026-12-15T19:18:12.200Z",
+  "savedAt": "2026-12-17T07:42:36.086Z",
   "document": {
     "format": "pankti-stationary-foundry",
     "version": 22,
-    "savedAt": "2026-12-13T23:55:25.100Z",
+    "savedAt": "2026-12-17T07:42:36.086Z",
     "page": {
       "id": "page",
       "kind": "page",
@@ -16,17 +16,17 @@
       "paddingUniform": false,
       "paddingMm": 10,
       "padding": {
-        "top": 10,
+        "top": 5,
         "right": 5,
-        "bottom": 10,
+        "bottom": 5,
         "left": 5
       },
       "children": [
         {
-          "id": "2a23bb9f-2d00-494f-8b48-c5c73e6096c4",
+          "id": "a4c00d0a-c60f-4a91-9d70-ce40f87e445a",
           "kind": "shape",
-          "shape": "rules",
-          "name": "Horizontal Grid Lines",
+          "shape": "grid",
+          "name": "Grid Dots",
           "parentId": "page",
           "visible": true,
           "reference": "content",
@@ -45,45 +45,32 @@
           "rotationDeg": 0,
           "rotationAnchorX": "center",
           "rotationAnchorY": "middle",
-          "orientation": "horizontal",
-          "count": 54,
-          "gapMm": 5,
-          "lengthMm": 200,
-          "spanLength": true,
-          "showStart": true,
-          "showEnd": true,
-          "showCheckboxes": false,
-          "checkboxSide": "start",
-          "checkboxOffsetMm": 5,
-          "checkboxColor": "#8f8f8f",
-          "checkboxBorderMm": 0.5,
-          "checkboxShape": "square",
+          "rows": 57,
+          "columns": 40,
+          "rowSpacingMm": 5,
+          "columnSpacingMm": 5,
+          "dotSizeMm": 0.6,
+          "dotColor": "#8f8f8f",
+          "showFirstRow": true,
+          "showLastRow": true,
+          "showFirstColumn": true,
+          "showLastColumn": true,
           "fill": null,
-          "showStroke": true,
+          "showStroke": false,
           "strokes": [
             {
-              "thickness": 0.25,
-              "color": "#afafaf",
-              "pattern": {
-                "id": "dotted-compact",
-                "name": "Dotted (Compact)",
-                "elements": [
-                  {
-                    "kind": "dot",
-                    "gapMm": 0.5
-                  }
-                ]
-              }
+              "thickness": 0.5,
+              "color": "#8f8f8f"
             }
           ],
           "strokeAlignment": "middle",
           "children": [
             {
-              "id": "cfc34cfc-56ce-4c09-b6eb-051cec3b809d",
+              "id": "9c140532-dfd6-42a1-b3d2-76bcebf1a5ff",
               "kind": "shape",
-              "shape": "rules",
-              "name": "Vertical Grid Lines",
-              "parentId": "2a23bb9f-2d00-494f-8b48-c5c73e6096c4",
+              "shape": "rectangle",
+              "name": "Info Box",
+              "parentId": "a4c00d0a-c60f-4a91-9d70-ce40f87e445a",
               "visible": true,
               "reference": "content",
               "paddingUniform": true,
@@ -94,98 +81,49 @@
                 "bottom": 0,
                 "left": 0
               },
-              "horizontalAlign": "center",
-              "verticalAlign": "middle",
-              "offsetX": 0,
-              "offsetY": 0,
+              "horizontalAlign": "right",
+              "verticalAlign": "bottom",
+              "offsetX": -4,
+              "offsetY": -4,
               "rotationDeg": 0,
               "rotationAnchorX": "center",
               "rotationAnchorY": "middle",
-              "orientation": "vertical",
-              "count": 40,
-              "gapMm": 5,
-              "lengthMm": 270,
-              "spanLength": true,
-              "showStart": true,
-              "showEnd": true,
-              "showCheckboxes": false,
-              "checkboxSide": "start",
-              "checkboxOffsetMm": 5,
-              "checkboxColor": "#8f8f8f",
-              "checkboxBorderMm": 0.5,
-              "checkboxShape": "square",
-              "fill": null,
+              "widthMm": 70,
+              "heightMm": 12,
+              "spanWidth": false,
+              "spanHeight": false,
+              "roundedTogether": true,
+              "cornerRadiusMm": 1,
+              "corners": {
+                "topLeft": 0,
+                "topRight": 0,
+                "bottomRight": 0,
+                "bottomLeft": 0
+              },
+              "fill": {
+                "kind": "solid",
+                "color": "#ffffff"
+              },
               "showStroke": true,
               "strokes": [
                 {
-                  "thickness": 0.25,
-                  "color": "#afafaf",
-                  "pattern": {
-                    "id": "dotted-compact",
-                    "name": "Dotted (Compact)",
-                    "elements": [
-                      {
-                        "kind": "dot",
-                        "gapMm": 0.5
-                      }
-                    ]
-                  }
-                }
-              ],
-              "strokeAlignment": "middle",
-              "children": [],
-              "contentBehindChildren": true,
-              "parentClip": "bleed"
-            },
-            {
-              "id": "b4491ff9-36ad-4363-b1d9-9e1544a75c06",
-              "kind": "shape",
-              "shape": "grid",
-              "name": "Grid Dots",
-              "parentId": "2a23bb9f-2d00-494f-8b48-c5c73e6096c4",
-              "visible": true,
-              "reference": "content",
-              "paddingUniform": true,
-              "paddingMm": 0,
-              "padding": {
-                "top": 0,
-                "right": 0,
-                "bottom": 0,
-                "left": 0
-              },
-              "horizontalAlign": "center",
-              "verticalAlign": "middle",
-              "offsetX": 0,
-              "offsetY": 0,
-              "rotationDeg": 0,
-              "rotationAnchorX": "center",
-              "rotationAnchorY": "middle",
-              "rows": 54,
-              "columns": 40,
-              "rowSpacingMm": 5,
-              "columnSpacingMm": 5,
-              "dotSizeMm": 0.6,
-              "dotColor": "#8f8f8f",
-              "showFirstRow": true,
-              "showLastRow": true,
-              "showFirstColumn": true,
-              "showLastColumn": true,
-              "fill": null,
-              "showStroke": false,
-              "strokes": [
-                {
                   "thickness": 0.5,
-                  "color": "#8f8f8f"
+                  "color": "#8f8f8f",
+                  "pattern": {
+                    "id": "solid",
+                    "name": "Solid",
+                    "elements": []
+                  }
                 }
               ],
               "strokeAlignment": "middle",
               "children": [
                 {
-                  "id": "f02ff1dd-b2b8-41f0-a837-9d62c8d543b1",
+                  "id": "ae92d841-c199-4213-aca8-f3add68159b0",
                   "kind": "shape",
-                  "shape": "rectangle",
-                  "name": "Info Box",
-                  "parentId": "b4491ff9-36ad-4363-b1d9-9e1544a75c06",
+                  "shape": "line",
+                  "name": "Info Line",
+                  "parentId": "9c140532-dfd6-42a1-b3d2-76bcebf1a5ff",
                   "visible": true,
                   "reference": "content",
                   "paddingUniform": true,
@@ -196,94 +134,37 @@
                     "bottom": 0,
                     "left": 0
                   },
-                  "horizontalAlign": "right",
+                  "horizontalAlign": "center",
                   "verticalAlign": "bottom",
-                  "offsetX": -4,
-                  "offsetY": -4,
+                  "offsetX": 0,
+                  "offsetY": -2,
                   "rotationDeg": 0,
                   "rotationAnchorX": "center",
                   "rotationAnchorY": "middle",
-                  "widthMm": 70,
-                  "heightMm": 12,
-                  "spanWidth": false,
-                  "spanHeight": false,
-                  "roundedTogether": true,
-                  "cornerRadiusMm": 1,
-                  "corners": {
-                    "topLeft": 0,
-                    "topRight": 0,
-                    "bottomRight": 0,
-                    "bottomLeft": 0
-                  },
-                  "fill": {
-                    "kind": "solid",
-                    "color": "#ffffff"
-                  },
+                  "orientation": "horizontal",
+                  "lengthMm": 62,
+                  "spanLength": true,
+                  "fill": null,
                   "showStroke": true,
                   "strokes": [
                     {
-                      "thickness": 0.5,
+                      "thickness": 0.33,
                       "color": "#8f8f8f",
                       "pattern": {
-                        "id": "solid",
-                        "name": "Solid",
-                        "elements": []
+                        "id": "dotted-compact",
+                        "name": "Dotted (Compact)",
+                        "elements": [
+                          {
+                            "kind": "dot",
+                            "gapMm": 0.5
+                          }
+                        ]
                       }
                     }
                   ],
                   "strokeAlignment": "middle",
-                  "children": [
-                    {
-                      "id": "068225a0-5089-44de-8d28-98f24a90867d",
-                      "kind": "shape",
-                      "shape": "line",
-                      "name": "Info Line",
-                      "parentId": "f02ff1dd-b2b8-41f0-a837-9d62c8d543b1",
-                      "visible": true,
-                      "reference": "content",
-                      "paddingUniform": true,
-                      "paddingMm": 0,
-                      "padding": {
-                        "top": 0,
-                        "right": 0,
-                        "bottom": 0,
-                        "left": 0
-                      },
-                      "horizontalAlign": "center",
-                      "verticalAlign": "bottom",
-                      "offsetX": 0,
-                      "offsetY": -2,
-                      "rotationDeg": 0,
-                      "rotationAnchorX": "center",
-                      "rotationAnchorY": "middle",
-                      "orientation": "horizontal",
-                      "lengthMm": 62,
-                      "spanLength": true,
-                      "fill": null,
-                      "showStroke": true,
-                      "strokes": [
-                        {
-                          "thickness": 0.25,
-                          "color": "#8f8f8f",
-                          "pattern": {
-                            "id": "dotted-compact",
-                            "name": "Dotted (Compact)",
-                            "elements": [
-                              {
-                                "kind": "dot",
-                                "gapMm": 0.5
-                              }
-                            ]
-                          }
-                        }
-                      ],
-                      "strokeAlignment": "middle",
-                      "children": [],
-                      "contentBehindChildren": false,
-                      "parentClip": "bleed"
-                    }
-                  ],
-                  "contentBehindChildren": true,
+                  "children": [],
+                  "contentBehindChildren": false,
                   "parentClip": "bleed"
                 }
               ],
@@ -291,11 +172,11 @@
               "parentClip": "bleed"
             },
             {
-              "id": "36247ac8-f427-4889-b131-130f474b2f24",
+              "id": "cb8955d8-8ffe-45b1-aa68-b9b20699c482",
               "kind": "shape",
               "shape": "text",
               "name": "Pankti",
-              "parentId": "2a23bb9f-2d00-494f-8b48-c5c73e6096c4",
+              "parentId": "a4c00d0a-c60f-4a91-9d70-ce40f87e445a",
               "visible": true,
               "reference": "content",
               "paddingUniform": true,
@@ -308,8 +189,8 @@
               },
               "horizontalAlign": "left",
               "verticalAlign": "bottom",
-              "offsetX": 0,
-              "offsetY": 0,
+              "offsetX": 0.5,
+              "offsetY": -0.5,
               "rotationDeg": 90,
               "rotationAnchorX": "center",
               "rotationAnchorY": "middle",
@@ -339,7 +220,15 @@
             }
           ],
           "contentBehindChildren": true,
-          "parentClip": "bleed"
+          "parentClip": "bleed",
+          "connectorType": "dot",
+          "connectorThicknessMm": 0.3,
+          "connectorCount": 4,
+          "connectorDashLengthMm": 0.6,
+          "showHorizontalConnectors": true,
+          "showVerticalConnectors": true,
+          "horizontalConnectorColor": "#afafaf",
+          "verticalConnectorColor": "#afafaf"
         }
       ],
       "contentBehindChildren": true,
@@ -349,25 +238,10 @@
       "bleedMm": 0.5,
       "nudgeMm": 0.25
     },
-    "strokeDefaults": {
-      "thickness": 0.25,
-      "gap": 1,
-      "color": "#afafaf",
-      "pattern": {
-        "id": "dotted-compact",
-        "name": "Dotted (Compact)",
-        "elements": [
-          {
-            "kind": "dot",
-            "gapMm": 0.5
-          }
-        ]
-      }
-    },
     "patterns": [],
     "colors": [
-      "#afafaf",
       "#8f8f8f",
+      "#afafaf",
       "#ffffff"
     ]
   }

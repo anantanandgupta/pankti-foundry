@@ -1,0 +1,472 @@
+{
+  "format": "pankti-stationary-foundry-template",
+  "version": 1,
+  "name": "Mini Graph - 5mm x 5mm - Grey",
+  "savedAt": "2026-12-17T09:03:01.213Z",
+  "document": {
+    "format": "pankti-stationary-foundry",
+    "version": 22,
+    "savedAt": "2026-12-17T09:03:01.211Z",
+    "page": {
+      "id": "page",
+      "kind": "page",
+      "name": "Page",
+      "parentId": null,
+      "visible": true,
+      "paddingUniform": false,
+      "paddingMm": 10,
+      "padding": {
+        "top": 5,
+        "right": 5,
+        "bottom": 5,
+        "left": 5
+      },
+      "children": [
+        {
+          "id": "8ce3caed-828c-4139-99e3-941d18fd81a6",
+          "kind": "shape",
+          "shape": "rules",
+          "name": "Horizontal - 10mm",
+          "parentId": "page",
+          "visible": true,
+          "reference": "padding",
+          "paddingUniform": true,
+          "paddingMm": 0,
+          "padding": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "horizontalAlign": "center",
+          "verticalAlign": "middle",
+          "offsetX": 0,
+          "offsetY": 0,
+          "rotationDeg": 0,
+          "rotationAnchorX": "center",
+          "rotationAnchorY": "middle",
+          "orientation": "horizontal",
+          "count": 28,
+          "gapMm": 10,
+          "lengthMm": 50,
+          "spanLength": true,
+          "showStart": true,
+          "showEnd": true,
+          "showCheckboxes": false,
+          "checkboxSide": "start",
+          "checkboxOffsetMm": 5,
+          "checkboxColor": "#8f8f8f",
+          "checkboxBorderMm": 0.5,
+          "checkboxShape": "square",
+          "fill": null,
+          "showStroke": true,
+          "strokes": [
+            {
+              "thickness": 0.35,
+              "color": "#bfbfbf",
+              "pattern": {
+                "id": "solid",
+                "name": "Solid",
+                "elements": []
+              }
+            }
+          ],
+          "strokeAlignment": "middle",
+          "children": [
+            {
+              "id": "b8e13368-df6e-46a9-8c8d-ac0525fd0c86",
+              "kind": "shape",
+              "shape": "rules",
+              "name": "Vertical - 1mm",
+              "parentId": "8ce3caed-828c-4139-99e3-941d18fd81a6",
+              "visible": true,
+              "reference": "padding",
+              "paddingUniform": true,
+              "paddingMm": 0,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              },
+              "horizontalAlign": "left",
+              "verticalAlign": "top",
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotationDeg": 0,
+              "rotationAnchorX": "center",
+              "rotationAnchorY": "middle",
+              "orientation": "vertical",
+              "count": 200,
+              "gapMm": 1,
+              "lengthMm": 100,
+              "spanLength": true,
+              "showStart": false,
+              "showEnd": false,
+              "showCheckboxes": false,
+              "checkboxSide": "start",
+              "checkboxOffsetMm": 5,
+              "checkboxColor": "#8f8f8f",
+              "checkboxBorderMm": 0.5,
+              "checkboxShape": "square",
+              "fill": null,
+              "showStroke": true,
+              "strokes": [
+                {
+                  "thickness": 0.15,
+                  "color": "#bfbfbf",
+                  "pattern": {
+                    "id": "solid",
+                    "name": "Solid",
+                    "elements": []
+                  }
+                }
+              ],
+              "strokeAlignment": "middle",
+              "children": [
+                {
+                  "id": "5a463f6c-d312-4009-aa0c-1a18b6c800dc",
+                  "kind": "shape",
+                  "shape": "rules",
+                  "name": "Horizontal - 1mm",
+                  "parentId": "b8e13368-df6e-46a9-8c8d-ac0525fd0c86",
+                  "visible": true,
+                  "reference": "padding",
+                  "paddingUniform": true,
+                  "paddingMm": 0,
+                  "padding": {
+                    "top": 0,
+                    "right": 0,
+                    "bottom": 0,
+                    "left": 0
+                  },
+                  "horizontalAlign": "left",
+                  "verticalAlign": "top",
+                  "offsetX": 0,
+                  "offsetY": 0,
+                  "rotationDeg": 0,
+                  "rotationAnchorX": "center",
+                  "rotationAnchorY": "middle",
+                  "orientation": "horizontal",
+                  "count": 280,
+                  "gapMm": 1,
+                  "lengthMm": 100,
+                  "spanLength": true,
+                  "showStart": false,
+                  "showEnd": false,
+                  "showCheckboxes": false,
+                  "checkboxSide": "start",
+                  "checkboxOffsetMm": 5,
+                  "checkboxColor": "#8f8f8f",
+                  "checkboxBorderMm": 0.5,
+                  "checkboxShape": "square",
+                  "fill": null,
+                  "showStroke": true,
+                  "strokes": [
+                    {
+                      "thickness": 0.15,
+                      "color": "#bfbfbf",
+                      "pattern": {
+                        "id": "solid",
+                        "name": "Solid",
+                        "elements": []
+                      }
+                    }
+                  ],
+                  "strokeAlignment": "middle",
+                  "children": [],
+                  "contentBehindChildren": true,
+                  "parentClip": "bleed"
+                }
+              ],
+              "contentBehindChildren": true,
+              "parentClip": "content"
+            },
+            {
+              "id": "4a4a6f1b-f537-4f51-84a7-da9ede83e9f2",
+              "kind": "shape",
+              "shape": "rules",
+              "name": "Vertical - 5mm",
+              "parentId": "8ce3caed-828c-4139-99e3-941d18fd81a6",
+              "visible": true,
+              "reference": "padding",
+              "paddingUniform": true,
+              "paddingMm": 0,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              },
+              "horizontalAlign": "left",
+              "verticalAlign": "top",
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotationDeg": 0,
+              "rotationAnchorX": "center",
+              "rotationAnchorY": "middle",
+              "orientation": "vertical",
+              "count": 40,
+              "gapMm": 5,
+              "lengthMm": 100,
+              "spanLength": true,
+              "showStart": false,
+              "showEnd": false,
+              "showCheckboxes": false,
+              "checkboxSide": "start",
+              "checkboxOffsetMm": 5,
+              "checkboxColor": "#8f8f8f",
+              "checkboxBorderMm": 0.5,
+              "checkboxShape": "square",
+              "fill": null,
+              "showStroke": true,
+              "strokes": [
+                {
+                  "thickness": 0.25,
+                  "color": "#bfbfbf",
+                  "pattern": {
+                    "id": "solid",
+                    "name": "Solid",
+                    "elements": []
+                  }
+                }
+              ],
+              "strokeAlignment": "middle",
+              "children": [
+                {
+                  "id": "fddef89e-79d8-419a-ba07-131a6d31b417",
+                  "kind": "shape",
+                  "shape": "rules",
+                  "name": "Horizontal - 5mm",
+                  "parentId": "4a4a6f1b-f537-4f51-84a7-da9ede83e9f2",
+                  "visible": true,
+                  "reference": "padding",
+                  "paddingUniform": true,
+                  "paddingMm": 0,
+                  "padding": {
+                    "top": 0,
+                    "right": 0,
+                    "bottom": 0,
+                    "left": 0
+                  },
+                  "horizontalAlign": "left",
+                  "verticalAlign": "top",
+                  "offsetX": 0,
+                  "offsetY": 0,
+                  "rotationDeg": 0,
+                  "rotationAnchorX": "center",
+                  "rotationAnchorY": "middle",
+                  "orientation": "horizontal",
+                  "count": 56,
+                  "gapMm": 5,
+                  "lengthMm": 100,
+                  "spanLength": true,
+                  "showStart": true,
+                  "showEnd": true,
+                  "showCheckboxes": false,
+                  "checkboxSide": "start",
+                  "checkboxOffsetMm": 5,
+                  "checkboxColor": "#8f8f8f",
+                  "checkboxBorderMm": 0.5,
+                  "checkboxShape": "square",
+                  "fill": null,
+                  "showStroke": true,
+                  "strokes": [
+                    {
+                      "thickness": 0.25,
+                      "color": "#bfbfbf",
+                      "pattern": {
+                        "id": "solid",
+                        "name": "Solid",
+                        "elements": []
+                      }
+                    }
+                  ],
+                  "strokeAlignment": "middle",
+                  "children": [],
+                  "contentBehindChildren": true,
+                  "parentClip": "content"
+                }
+              ],
+              "contentBehindChildren": true,
+              "parentClip": "content"
+            },
+            {
+              "id": "ca0236e7-9eb3-461a-93f7-172f4b0699dd",
+              "kind": "shape",
+              "shape": "rules",
+              "name": "Vertical - 10mm",
+              "parentId": "8ce3caed-828c-4139-99e3-941d18fd81a6",
+              "visible": true,
+              "reference": "padding",
+              "paddingUniform": true,
+              "paddingMm": 0,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              },
+              "horizontalAlign": "left",
+              "verticalAlign": "top",
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotationDeg": 0,
+              "rotationAnchorX": "center",
+              "rotationAnchorY": "middle",
+              "orientation": "vertical",
+              "count": 20,
+              "gapMm": 10,
+              "lengthMm": 100,
+              "spanLength": true,
+              "showStart": true,
+              "showEnd": true,
+              "showCheckboxes": false,
+              "checkboxSide": "start",
+              "checkboxOffsetMm": 5,
+              "checkboxColor": "#8f8f8f",
+              "checkboxBorderMm": 0.5,
+              "checkboxShape": "square",
+              "fill": null,
+              "showStroke": true,
+              "strokes": [
+                {
+                  "thickness": 0.35,
+                  "color": "#bfbfbf",
+                  "pattern": {
+                    "id": "solid",
+                    "name": "Solid",
+                    "elements": []
+                  }
+                }
+              ],
+              "strokeAlignment": "middle",
+              "children": [],
+              "contentBehindChildren": true,
+              "parentClip": "bleed"
+            },
+            {
+              "id": "f2f7f116-3eaf-45ba-9978-58cfdb966d8d",
+              "kind": "shape",
+              "shape": "rectangle",
+              "name": "Info Box",
+              "parentId": "8ce3caed-828c-4139-99e3-941d18fd81a6",
+              "visible": true,
+              "reference": "content",
+              "paddingUniform": true,
+              "paddingMm": 0,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              },
+              "horizontalAlign": "right",
+              "verticalAlign": "bottom",
+              "offsetX": -4,
+              "offsetY": -4,
+              "rotationDeg": 0,
+              "rotationAnchorX": "center",
+              "rotationAnchorY": "middle",
+              "widthMm": 70,
+              "heightMm": 12,
+              "spanWidth": false,
+              "spanHeight": false,
+              "roundedTogether": true,
+              "cornerRadiusMm": 1,
+              "corners": {
+                "topLeft": 0,
+                "topRight": 0,
+                "bottomRight": 0,
+                "bottomLeft": 0
+              },
+              "fill": {
+                "kind": "solid",
+                "color": "#ffffff"
+              },
+              "showStroke": true,
+              "strokes": [
+                {
+                  "thickness": 0.35,
+                  "color": "#bfbfbf",
+                  "pattern": {
+                    "id": "solid",
+                    "name": "Solid",
+                    "elements": []
+                  }
+                }
+              ],
+              "strokeAlignment": "middle",
+              "children": [
+                {
+                  "id": "50342716-9109-45f8-8487-387b34d3473d",
+                  "kind": "shape",
+                  "shape": "line",
+                  "name": "Info Line",
+                  "parentId": "f2f7f116-3eaf-45ba-9978-58cfdb966d8d",
+                  "visible": true,
+                  "reference": "content",
+                  "paddingUniform": true,
+                  "paddingMm": 0,
+                  "padding": {
+                    "top": 0,
+                    "right": 0,
+                    "bottom": 0,
+                    "left": 0
+                  },
+                  "horizontalAlign": "center",
+                  "verticalAlign": "bottom",
+                  "offsetX": 0,
+                  "offsetY": -2,
+                  "rotationDeg": 0,
+                  "rotationAnchorX": "center",
+                  "rotationAnchorY": "middle",
+                  "orientation": "horizontal",
+                  "lengthMm": 62,
+                  "spanLength": true,
+                  "fill": null,
+                  "showStroke": true,
+                  "strokes": [
+                    {
+                      "thickness": 0.3,
+                      "color": "#bfbfbf",
+                      "pattern": {
+                        "id": "dotted-compact",
+                        "name": "Dotted (Compact)",
+                        "elements": [
+                          {
+                            "kind": "dot",
+                            "gapMm": 0.5
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "strokeAlignment": "middle",
+                  "children": [],
+                  "contentBehindChildren": false,
+                  "parentClip": "bleed"
+                }
+              ],
+              "contentBehindChildren": true,
+              "parentClip": "bleed"
+            }
+          ],
+          "contentBehindChildren": true,
+          "parentClip": "content"
+        }
+      ],
+      "contentBehindChildren": true,
+      "paperSize": "a4",
+      "orientation": "portrait",
+      "borderless": false,
+      "bleedMm": 0.5,
+      "nudgeMm": 0.25
+    },
+    "patterns": [],
+    "colors": [
+      "#bfbfbf",
+      "#ffffff"
+    ]
+  }
+}

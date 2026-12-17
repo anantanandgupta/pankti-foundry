@@ -328,16 +328,6 @@
       "bleedMm": 0.5,
       "nudgeMm": 0.25
     },
-    "strokeDefaults": {
-      "thickness": 0.25,
-      "gap": 1,
-      "color": "#afafaf",
-      "pattern": {
-        "id": "solid",
-        "name": "Solid",
-        "elements": []
-      }
-    },
     "patterns": [],
     "colors": [
       "#afafaf",

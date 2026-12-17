@@ -127,6 +127,38 @@
     {
       "fileName": "index-page-8mm-solid.psft",
       "category": "others"
+    },
+    {
+      "fileName": "mini-graph-5mm-x-5mm-grey.psft",
+      "category": "graphs"
+    },
+    {
+      "fileName": "mini-graph-4mm-x-4mm-grey.psft",
+      "category": "graphs"
+    },
+    {
+      "fileName": "mini-graph-5mm-x-5mm-green.psft",
+      "category": "graphs"
+    },
+    {
+      "fileName": "mini-graph-4mm-x-4mm-green.psft",
+      "category": "graphs"
+    },
+    {
+      "fileName": "mini-graph-5mm-x-5mm-blue.psft",
+      "category": "graphs"
+    },
+    {
+      "fileName": "mini-graph-4mm-x-4mm-blue.psft",
+      "category": "graphs"
+    },
+    {
+      "fileName": "mini-graph-5mm-x-5mm-orange.psft",
+      "category": "graphs"
+    },
+    {
+      "fileName": "mini-graph-4mm-x-4mm-orange.psft",
+      "category": "graphs"
     }
   ]
 }
