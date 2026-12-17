@@ -159,6 +159,18 @@
     {
       "fileName": "mini-graph-4mm-x-4mm-orange.psft",
       "category": "graphs"
+    },
+    {
+      "fileName": "grid-10x10-dotted-grey-dense.psft",
+      "category": "grids"
+    },
+    {
+      "fileName": "grid-8x8-dotted-grey-dense.psft",
+      "category": "grids"
+    },
+    {
+      "fileName": "grid-4x4-dotted-grey-dense.psft",
+      "category": "grids"
     }
   ]
 }

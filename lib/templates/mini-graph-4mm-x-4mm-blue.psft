@@ -2,11 +2,11 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Mini Graph - 4mm x 4mm - Blue",
-  "savedAt": "2026-12-17T09:06:17.996Z",
+  "savedAt": "2026-12-17T13:21:56.866Z",
   "document": {
     "format": "pankti-stationary-foundry",
     "version": 22,
-    "savedAt": "2026-12-17T09:06:17.995Z",
+    "savedAt": "2026-12-17T13:21:56.866Z",
     "page": {
       "id": "page",
       "kind": "page",
@@ -450,6 +450,53 @@
               ],
               "contentBehindChildren": true,
               "parentClip": "bleed"
+            },
+            {
+              "id": "9d03812a-eb18-400b-97cc-8a2b90fe92d3",
+              "kind": "shape",
+              "shape": "text",
+              "name": "Pankti",
+              "parentId": "8ce3caed-828c-4139-99e3-941d18fd81a6",
+              "visible": true,
+              "reference": "content",
+              "paddingUniform": true,
+              "paddingMm": 0,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              },
+              "horizontalAlign": "left",
+              "verticalAlign": "bottom",
+              "offsetX": 0.5,
+              "offsetY": -0.5,
+              "rotationDeg": 90,
+              "rotationAnchorX": "center",
+              "rotationAnchorY": "middle",
+              "text": "Pankti (4mm x 4mm)",
+              "fontFamily": "Verdana",
+              "fontWeight": 400,
+              "fontSizeMm": 2.5,
+              "color": "#a4dded",
+              "textAlign": "left",
+              "baseline": "alphabetic",
+              "wrap": true,
+              "fill": {
+                "kind": "solid",
+                "color": "#ffffff"
+              },
+              "showStroke": false,
+              "strokes": [
+                {
+                  "thickness": 0.5,
+                  "color": "#8f8f8f"
+                }
+              ],
+              "strokeAlignment": "middle",
+              "children": [],
+              "contentBehindChildren": false,
+              "parentClip": "bleed"
             }
           ],
           "contentBehindChildren": true,
@@ -466,7 +513,8 @@
     "patterns": [],
     "colors": [
       "#a4dded",
-      "#ffffff"
+      "#ffffff",
+      "#8f8f8f"
     ]
   }
 }

@@ -2,11 +2,11 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Grid - 8x8 - Dotted Grey",
-  "savedAt": "2026-12-17T08:02:49.432Z",
+  "savedAt": "2026-12-17T13:04:50.055Z",
   "document": {
     "format": "pankti-stationary-foundry",
     "version": 22,
-    "savedAt": "2026-12-17T08:02:49.431Z",
+    "savedAt": "2026-12-17T13:04:50.054Z",
     "page": {
       "id": "page",
       "kind": "page",
@@ -57,7 +57,7 @@
           "showLastColumn": false,
           "connectorType": "dot",
           "connectorThicknessMm": 0.3,
-          "connectorCount": 11,
+          "connectorCount": 7,
           "connectorDashLengthMm": 1,
           "horizontalConnectorColor": "#afafaf",
           "verticalConnectorColor": "#afafaf",

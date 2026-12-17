@@ -2,11 +2,11 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Grid - 10x10 - Dotted Grey",
-  "savedAt": "2026-12-17T07:59:44.587Z",
+  "savedAt": "2026-12-17T13:05:38.561Z",
   "document": {
     "format": "pankti-stationary-foundry",
     "version": 22,
-    "savedAt": "2026-12-17T07:59:44.587Z",
+    "savedAt": "2026-12-17T13:05:38.560Z",
     "page": {
       "id": "page",
       "kind": "page",
@@ -57,7 +57,7 @@
           "showLastColumn": false,
           "connectorType": "dot",
           "connectorThicknessMm": 0.3,
-          "connectorCount": 15,
+          "connectorCount": 9,
           "connectorDashLengthMm": 1,
           "horizontalConnectorColor": "#afafaf",
           "verticalConnectorColor": "#afafaf",
