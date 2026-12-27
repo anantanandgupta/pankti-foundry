@@ -2,10 +2,10 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Mini Graph - 5mm x 5mm - Blue",
-  "savedAt": "2026-12-17T13:21:30.708Z",
+  "savedAt": "2026-12-27T14:04:55.160Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 22,
+    "version": 33,
     "savedAt": "2026-12-17T13:21:30.708Z",
     "page": {
       "id": "page",
@@ -508,13 +508,16 @@
       "orientation": "portrait",
       "borderless": false,
       "bleedMm": 0.5,
-      "nudgeMm": 0.25
+      "nudgeMm": 0.25,
+      "customWidthMm": 210,
+      "customHeightMm": 297
     },
     "patterns": [],
     "colors": [
       "#a4dded",
       "#ffffff",
       "#8f8f8f"
-    ]
+    ],
+    "colorDefinitions": []
   }
 }

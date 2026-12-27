@@ -2,10 +2,10 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Grid - 5x5 - Solid Grey",
-  "savedAt": "2026-12-15T19:18:12.203Z",
+  "savedAt": "2026-12-27T14:04:55.156Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 22,
+    "version": 33,
     "savedAt": "2026-12-13T23:33:08.191Z",
     "page": {
       "id": "page",
@@ -344,13 +344,16 @@
       "orientation": "portrait",
       "borderless": false,
       "bleedMm": 0.5,
-      "nudgeMm": 0.25
+      "nudgeMm": 0.25,
+      "customWidthMm": 210,
+      "customHeightMm": 297
     },
     "patterns": [],
     "colors": [
       "#afafaf",
       "#8f8f8f",
       "#ffffff"
-    ]
+    ],
+    "colorDefinitions": []
   }
 }

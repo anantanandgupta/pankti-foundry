@@ -2,10 +2,10 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Index Page - 8mm - Solid",
-  "savedAt": "2026-12-15T19:33:43.313Z",
+  "savedAt": "2026-12-27T14:04:55.158Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 22,
+    "version": 33,
     "savedAt": "2026-12-15T19:33:43.312Z",
     "page": {
       "id": "page",
@@ -511,13 +511,16 @@
       "orientation": "portrait",
       "borderless": false,
       "bleedMm": 0.5,
-      "nudgeMm": 0.25
+      "nudgeMm": 0.25,
+      "customWidthMm": 210,
+      "customHeightMm": 297
     },
     "patterns": [],
     "colors": [
       "#8f8f8f",
       "#afafaf",
       "#ffffff"
-    ]
+    ],
+    "colorDefinitions": []
   }
 }

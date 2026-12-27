@@ -2,10 +2,10 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Ruled - 10mm - Solid",
-  "savedAt": "2026-12-13T22:13:49.279Z",
+  "savedAt": "2026-12-27T14:04:55.161Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 22,
+    "version": 33,
     "savedAt": "2026-12-13T22:13:49.278Z",
     "page": {
       "id": "page",
@@ -326,13 +326,16 @@
       "orientation": "portrait",
       "borderless": false,
       "bleedMm": 0.5,
-      "nudgeMm": 0.25
+      "nudgeMm": 0.25,
+      "customWidthMm": 210,
+      "customHeightMm": 297
     },
     "patterns": [],
     "colors": [
       "#afafaf",
       "#8f8f8f",
       "#ffffff"
-    ]
+    ],
+    "colorDefinitions": []
   }
 }

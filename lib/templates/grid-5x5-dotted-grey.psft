@@ -2,10 +2,10 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Grid - 5x5 - Dotted Grey",
-  "savedAt": "2026-12-17T13:03:54.307Z",
+  "savedAt": "2026-12-27T14:04:55.155Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 22,
+    "version": 33,
     "savedAt": "2026-12-17T13:03:54.306Z",
     "page": {
       "id": "page",
@@ -285,13 +285,16 @@
       "orientation": "portrait",
       "borderless": false,
       "bleedMm": 0.5,
-      "nudgeMm": 0.25
+      "nudgeMm": 0.25,
+      "customWidthMm": 210,
+      "customHeightMm": 297
     },
     "patterns": [],
     "colors": [
       "#8f8f8f",
       "#afafaf",
       "#ffffff"
-    ]
+    ],
+    "colorDefinitions": []
   }
 }

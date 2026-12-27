@@ -2,10 +2,10 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Graph - 8x8 - Grid Lines",
-  "savedAt": "2026-12-17T07:43:09.885Z",
+  "savedAt": "2026-12-27T14:04:55.153Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 22,
+    "version": 33,
     "savedAt": "2026-12-17T07:43:09.884Z",
     "page": {
       "id": "page",
@@ -236,13 +236,16 @@
       "orientation": "portrait",
       "borderless": false,
       "bleedMm": 0.5,
-      "nudgeMm": 0.25
+      "nudgeMm": 0.25,
+      "customWidthMm": 210,
+      "customHeightMm": 297
     },
     "patterns": [],
     "colors": [
       "#8f8f8f",
       "#afafaf",
       "#ffffff"
-    ]
+    ],
+    "colorDefinitions": []
   }
 }
